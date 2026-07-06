@@ -1,0 +1,111 @@
+.card {
+  position: relative;
+  padding: 26px 24px 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.4s var(--ease-out-expo), border-color 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+  box-shadow: 0 20px 40px -20px rgba(27, 29, 40, 0.14);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.cat {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+.badge {
+  background: var(--orange-soft);
+  color: var(--orange-deep);
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+.name {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.15;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.name:hover { color: var(--orange); }
+
+.tagline {
+  font-size: 13px;
+  color: var(--ink-mute);
+  line-height: 1.55;
+  min-height: 40px;
+}
+
+.meta {
+  display: flex;
+  gap: 18px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 4px 0 6px;
+}
+.meta > div { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.meta span {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+.meta strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.meta em {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--ink-mute);
+}
+.turn { color: var(--teal-deep) !important; font-size: 13.5px !important; }
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.primary {
+  flex: 1;
+  padding: 11px 14px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background 0.3s;
+}
+.primary:hover { background: var(--orange); }
+.secondary {
+  padding: 11px 14px;
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.secondary:hover { color: var(--orange); }
